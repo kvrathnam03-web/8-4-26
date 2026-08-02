@@ -1,0 +1,13 @@
+print("my daily routine is")
+print("wake up and brush my teeth")
+print ("then take a bath ")
+print("then place conditner in my hair")
+print ("then eat breakfast")
+print("then i usally go outside to play with my freinds")
+print("then i eat lunch")
+print("then i sit down and enjoy for few hours")
+print("then i study for 30 min")
+print ("then eat dinner")
+print("then if it is a school night i go to sleep if it isn't i watch a movie with my family")
+#math
+print("the estimate i study every week is",30*7,"min")
